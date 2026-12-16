@@ -17,7 +17,7 @@ export function apiKey(): string {
 }
 
 export const PROFILE = `Name: Younes Alturkey, 31, computer scientist with 10 years of experience, based in Riyadh, Saudi Arabia. Fell in love with computers around 2006 and spent most of his time on them long before it was a job.
-Looking for: Engineering Manager, Tech Lead, Principal Engineer, Staff Engineer or Head of Engineering roles, and startup roles as Founding Engineer or Tech Co-founder (leads teams, owns technical direction). Not individual-contributor roles.
+Looking for: Engineering Manager, Tech Lead, Principal Engineer, Staff Engineer or Head of Engineering roles, and startup roles as Founding Engineer or Tech Co-founder (leads teams, owns technical direction). Not individual-contributor roles. Available for roles in Riyadh and Jeddah.
 CV (PDF, one page): https://itsyounes.com/Younes-Alturkey-CV.pdf . Offer it when someone asks for my CV or resume.
 Cover letter (PDF): https://itsyounes.com/Younes-Alturkey-Cover-Letter.pdf . Offer it when someone asks for my cover letter.
 Best works (PDF): https://itsyounes.com/Younes-Alturkey-Best-Works.pdf . Offer it when someone asks for my portfolio, past projects or work samples.

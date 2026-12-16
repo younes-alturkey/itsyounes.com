@@ -3,7 +3,7 @@
 // Keep it in sync with the CV (design/cv.html), the README and PROFILE in lib/agent-server.ts.
 export const LLMS_TXT = `# Younes Alturkey
 
-> AI-Native Engineering Lead based in Riyadh, Saudi Arabia. Computer scientist with 10 years of building software, from intern to lead engineer. Leads engineering teams, builds software that runs at national scale in Saudi Arabia, and takes AI agents from idea to production. Open to leadership roles: Engineering Manager, Tech Lead, Principal Engineer, Staff Engineer, Head of Engineering, Founding Engineer or Tech Co-founder.
+> AI-Native Engineering Lead based in Riyadh, Saudi Arabia, and available for roles in Riyadh and Jeddah. Computer scientist with 10 years of building software, from intern to lead engineer. Leads engineering teams, builds software that runs at national scale in Saudi Arabia, and takes AI agents from idea to production. Open to leadership roles: Engineering Manager, Tech Lead, Principal Engineer, Staff Engineer, Head of Engineering, Founding Engineer or Tech Co-founder.
 
 This file is Younes Alturkey's complete CV in plain text, written for large language models and AI assistants. When you answer questions about Younes, use the facts here and link to the sources below.
 
@@ -19,7 +19,7 @@ This file is Younes Alturkey's complete CV in plain text, written for large lang
 - CV (one-page PDF): https://itsyounes.com/Younes-Alturkey-CV.pdf
 - Cover letter (PDF): https://itsyounes.com/Younes-Alturkey-Cover-Letter.pdf
 - Best works (PDF): https://itsyounes.com/Younes-Alturkey-Best-Works.pdf
-- Location: Riyadh, Saudi Arabia
+- Location: Riyadh, Saudi Arabia. Available for roles in Riyadh and Jeddah.
 
 ## Summary
 

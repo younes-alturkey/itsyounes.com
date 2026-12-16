@@ -10,7 +10,7 @@ export const SEO = {
     keywords: [
       'Younes Alturkey', 'AI-Native Engineering Lead', 'engineering leader', 'Engineering Manager', 'Tech Lead', 'Principal Engineer',
       'Staff Engineer', 'Head of Engineering', 'Founding Engineer', 'Tech Co-founder', 'AI agents', 'agentic AI', 'LLM', 'AI engineering',
-      'software engineer Riyadh', 'Saudi Arabia', 'full-stack engineer', 'TypeScript', 'React', 'Next.js', 'Node.js', '.NET', 'Python',
+      'software engineer Riyadh', 'software engineer Jeddah', 'Saudi Arabia', 'full-stack engineer', 'TypeScript', 'React', 'Next.js', 'Node.js', '.NET', 'Python',
       'technology strategy', 'engineering leadership', 'Scrum Master', 'Salla', 'National eLearning Center', 'Wolffish', 'portfolio',
     ],
   },
@@ -19,7 +19,7 @@ export const SEO = {
     ogAlt: 'يونس التركي، قائد هندسي بعقلية الذكاء الاصطناعي. 10 سنوات من الخبرة، يقود فرق الهندسة ويبني وكلاء ذكاء اصطناعي. الرياض، المملكة العربية السعودية.',
     keywords: [
       'يونس التركي', 'قائد هندسي', 'مدير هندسة', 'قائد تقني', 'مهندس رئيسي', 'رئيس الهندسة', 'مهندس مؤسس', 'شريك مؤسس تقني',
-      'وكلاء الذكاء الاصطناعي', 'الذكاء الاصطناعي', 'هندسة البرمجيات', 'مهندس برمجيات الرياض', 'المملكة العربية السعودية',
+      'وكلاء الذكاء الاصطناعي', 'الذكاء الاصطناعي', 'هندسة البرمجيات', 'مهندس برمجيات الرياض', 'مهندس برمجيات جدة', 'المملكة العربية السعودية',
       'استراتيجية التقنية', 'قيادة الفرق الهندسية', 'سكرم ماستر', 'سلة', 'المركز الوطني للتعليم الإلكتروني', 'Younes Alturkey', 'Wolffish',
     ],
   },

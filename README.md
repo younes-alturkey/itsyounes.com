@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>AI-Native Engineering Lead</b><br />
-  Riyadh, Saudi Arabia
+  Riyadh & Jeddah, Saudi Arabia
 </p>
 
 <p align="center">

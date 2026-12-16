@@ -6,12 +6,12 @@ export const en = {
   meta: {
     title: 'Younes Alturkey · AI-Native Engineering Lead',
     description:
-      'Younes Alturkey, computer scientist with 10 years of experience. Leads engineering teams and builds AI agents that get real work done. Open to Engineering Manager, Tech Lead, Principal, Staff, Head of Engineering, Founding Engineer and Tech Co-founder roles in Riyadh.',
+      'Younes Alturkey, computer scientist with 10 years of experience. Leads engineering teams and builds AI agents that get real work done. Open to Engineering Manager, Tech Lead, Principal, Staff, Head of Engineering, Founding Engineer and Tech Co-founder roles in Riyadh and Jeddah.',
   },
   nav: { ask: 'Ask', track: 'Track record', contact: 'Contact', cv: 'CV', coverLetter: 'Cover letter', bestWorks: 'Best works', whatsapp: 'WhatsApp' },
   hero: {
     name: 'Younes Alturkey',
-    sub: 'Riyadh, Saudi Arabia',
+    sub: 'Riyadh & Jeddah, Saudi Arabia',
     eyebrow: 'Computer scientist with 10 years of experience, open to',
     roles: 'Engineering Manager · Tech Lead · Principal Engineer · Staff Engineer · Head of Engineering · Founding Engineer · Tech Co-founder',
     h1: 'I lead engineers and build AI agents that get real work done.',
@@ -117,7 +117,7 @@ export const en = {
   },
   contact: {
     title: "Let's talk",
-    lede: 'Based in Riyadh. I reply fastest on WhatsApp.',
+    lede: 'Available in Riyadh and Jeddah. I reply fastest on WhatsApp.',
     wa: 'WhatsApp +966 53 865 4514',
     call: 'Call +966 53 865 4514',
   },
