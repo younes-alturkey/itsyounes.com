@@ -51,9 +51,9 @@ I built and shipped national digital learning products. I delivered Tawakkalna m
 
 At the National Company of Telecommunications & Information Security, I was promoted from Software Engineer to Lead and led a team of seven engineers, spanning software, hardware, firmware and security, to build a proprietary, full-stack secrets management and encryption system from the ground up. We designed our own custom hardware, wrote its firmware in-house and built the software on top, with security as the first requirement at every layer, so the system keeps highly sensitive secrets safe and is built to resist attack.
 
-- Product owner of a key management system: led its development from the hardware and firmware to the interface and system-wide integration.
-- Designed the interface of a secure fax system and added new features to it.
-- Contributed interface work to a quantum key generation platform.
+- Product owner of a flagship security product: led its development from the hardware and firmware to the interface and system-wide integration.
+- Designed the interface of a secure communications product and added new features to it.
+- Contributed interface work to an advanced security platform.
 
 ### .NET Developer · Saudi Federation for Cybersecurity, Programming & Drones (SAFCSP)
 *Apr 2021 – Aug 2021*
@@ -70,7 +70,7 @@ I worked on the initial stages of Nahdi's e-commerce app, which brings hundreds 
 
 During university, I worked on web projects for government entities.
 
-## Open source
+## Cutting-edge AI project
 
 **[Wolffish](https://younes-alturkey.github.io/wolffish)** ([code](https://github.com/younes-alturkey/wolffish), MIT license): a battle-tested agentic AI harness that plans, uses tools, checks its own results and finishes the job. It runs on Windows, macOS, Linux, Android and iOS, as browser extensions, and on PCs, laptops or VPS servers, with a web UI and support for many AI providers. Used by tens of people.
 

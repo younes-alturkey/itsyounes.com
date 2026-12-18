@@ -43,9 +43,9 @@ Built and shipped national digital learning products.
 
 ### Lead Software Engineer, NTIS (Aug 2021 to Sep 2023)
 National Company of Telecommunications & Information Security. Promoted from Software Engineer to Lead Software Engineer. Led a team of seven engineers, spanning software, hardware, firmware and security, to build a proprietary, full-stack secrets management and encryption system from the ground up. We designed our own custom hardware, wrote its firmware in-house and built the software on top, with security as the first requirement at every layer, so the system keeps highly sensitive secrets safe and is built to resist attack.
-- Product owner of a key management system: led its development from the hardware and firmware to the interface and system-wide integration.
-- Designed the interface of a secure fax system and added new features to it.
-- Contributed interface work to a quantum key generation platform.
+- Product owner of a flagship security product: led its development from the hardware and firmware to the interface and system-wide integration.
+- Designed the interface of a secure communications product and added new features to it.
+- Contributed interface work to an advanced security platform.
 
 ### .NET Developer, Saudi Federation for Cybersecurity, Programming & Drones (SAFCSP) (Apr 2021 to Aug 2021)
 Built Git-Tuwaiq in .NET, a proprietary, self-hosted Git server for Tuwaiq Academy that lets students create and share code repositories on infrastructure the academy fully controls. Led a team of 10 developers that reverse-engineered the Tawakkalna app and built a working proprietary clone of it. Tuwaiq Academy bootcamp graduate.

@@ -96,6 +96,14 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           </div>
         </section>
 
+        <section className="edu">
+          <h2>{t.edu.title}</h2>
+          <div className="edu-row">
+            <div><b>{t.edu.degree}</b><span>{t.edu.school}</span></div>
+            <div className="edu-meta"><b>{t.edu.gpa}</b><span className="when">{t.edu.when}</span></div>
+          </div>
+        </section>
+
         <section id="track" className="track">
           <h2>{t.track.title}</h2>
           <div className="proof">

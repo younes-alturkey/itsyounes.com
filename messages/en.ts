@@ -73,6 +73,7 @@ export const en = {
       { key: 'advise', title: 'Advise and consult', text: 'Comfortable with C-level and non-technical stakeholders. I explain trade-offs in plain language, mentor client teams on good engineering practice, and leave capability behind, not dependence.' },
     ],
   },
+  edu: { title: 'Education', degree: 'B.S. Computer Science, Honors', school: 'King Abdulaziz University, Jeddah', gpa: 'GPA 4.55 / 5', when: '2016 – 2021' },
   track: {
     title: 'Track record',
     proof: [
@@ -84,11 +85,10 @@ export const en = {
     timeline: [
       { when: '2025 – now', title: 'Senior Software Engineer', org: 'Salla', text: 'Saudi Arabia\'s leading e-commerce platform. I work on the merchant dashboard thousands of merchants use to serve millions of customers, including merchant onboarding, reports, and merchant authentication and security. I keep it fast and ship features daily.' },
       { when: '2023 – 2025', title: 'Software Engineer', org: 'National eLearning Center', text: 'Core features of FutureX, the national e-learning platform, and its apps. Tawakkalna mini apps for 30M users, the Growth app live on both stores in two weeks, and a nomination system for tens of thousands of students.' },
-      { when: '2021 – 2023', title: 'Software Engineer → Lead Software Engineer', org: 'NTIS', text: 'Led seven engineers to build a full-stack secrets management and encryption system, from custom hardware and in-house firmware to the software that runs on top. Product owner of a key management system, designed the interface of a secure fax system, and contributed interface work to a quantum key generation platform.' },
+      { when: '2021 – 2023', title: 'Software Engineer → Lead Software Engineer', org: 'NTIS', text: 'Led seven engineers to build a full-stack secrets management and encryption system, from custom hardware and in-house firmware to the software that runs on top. Product owner of a flagship security product, designed the interface of a secure communications product, and contributed interface work to an advanced security platform.' },
       { when: '2021', title: '.NET Developer', org: 'Saudi Federation for Cybersecurity, Programming and Drones (SAFCSP)', text: 'Built Git-Tuwaiq, a self-hosted Git server for Tuwaiq Academy, in .NET, and led 10 developers who reverse-engineered the Tawakkalna app and rebuilt a working clone.' },
       { when: '2021', title: 'Developer', org: 'Nahdi Medical Company', text: 'Early stages of Nahdi\'s e-commerce app: Flutter and Dart in a thin Kotlin wrapper, a Magento 2 backend and Algolia search across hundreds of thousands of products.' },
       { when: '2020', title: 'Intern Developer', org: 'Ministry of Communications and IT', text: 'Web projects for government entities, during my studies.' },
-      { when: '2016 – 2021', title: 'B.S. Computer Science, Honors', org: 'King Abdulaziz University', text: 'GPA 4.55 / 5.' },
       { when: '2006 – 2016', title: 'Fell in love with computers', org: '', text: 'Spent most of my time on them: taking machines apart, building things, learning to code long before it was a job.' },
     ],
     certs: 'Certified SAFe 5 Scrum Master · Certified Scrum Developer · Saudi Council of Engineers · IELTS 7.5 · Native Arabic',
@@ -96,7 +96,7 @@ export const en = {
     companies: 'Companies I worked for',
   },
   best: {
-    title: 'My best work',
+    title: 'Cutting-edge AI project',
     name: 'Wolffish',
     tag: 'Open source · MIT',
     text: 'A battle-tested agentic harness that does the work and does not give up. It plans, uses tools, checks its own results and finishes the job. Already used by tens of people.',

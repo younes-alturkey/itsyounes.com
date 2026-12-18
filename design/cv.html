@@ -37,8 +37,14 @@
   .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; margin-bottom: 1pt; }
   .job-title { font-weight: 700; color: #0b1730; }
   .job-org { font-weight: 600; color: #22303f; }
-  .dates { white-space: nowrap; color: #4b5b70; font-size: 9pt; font-weight: 600; }
+  .dates { white-space: nowrap; color: #1769c9; font-size: 9pt; font-weight: 600; }
   .job p { color: #22303f; }
+
+  .job.featured {
+    background: #eef5ff; border: 1px solid #cfe0f5; border-left: 3.5pt solid #1769c9;
+    border-radius: 3pt; padding: 4pt 7pt 4pt 8pt; margin: 1.5pt 0 5.5pt;
+  }
+  .job.featured .job-org { color: #1769c9; }
 
   .grid { display: grid; grid-template-columns: 1fr; gap: 2pt; }
   .skill b { color: #0b1730; font-weight: 700; }
@@ -70,8 +76,8 @@
 
   <h2>Experience</h2>
 
-  <div class="job">
-    <div class="job-head"><div><span class="job-title">Senior Software Engineer</span> | <span class="job-org">Salla</span></div><div class="dates">Jan 2025 – Present</div></div>
+  <div class="job featured">
+    <div class="job-head"><div><span class="job-title">Senior Software Engineer</span> | <span class="job-org">Salla E-Commerce Platform</span></div><div class="dates">Jan 2025 – Present</div></div>
     <p>I work on the merchant dashboard of Salla, one of Saudi Arabia's leading e-commerce platforms, which thousands of merchants use every day to run their stores and serve millions of customers. I work on merchant onboarding, the reports system, and merchant authentication and security, keep it fast and reliable as it grows, and ship to production every day.</p>
   </div>
 
@@ -82,7 +88,7 @@
 
   <div class="job">
     <div class="job-head"><div><span class="job-title">Lead Software Engineer</span> | <span class="job-org">NTIS</span></div><div class="dates">Aug 2021 – Sep 2023</div></div>
-    <p>At the National Company of Telecommunications &amp; Information Security, I was promoted from Software Engineer to Lead and led a team of seven engineers, spanning software, hardware, firmware and security, to build a proprietary, full-stack secrets management and encryption system from the ground up: custom hardware, in-house firmware and the software on top, with security first at every layer. I was product owner of a key management system, designed the interface of a secure fax system and contributed interface work to a quantum key generation platform.</p>
+    <p>At the National Company of Telecommunications &amp; Information Security, I was promoted from Software Engineer to Lead and led a team of seven engineers, spanning software, hardware, firmware and security, to build a proprietary, full-stack secrets management and encryption system from the ground up: custom hardware, in-house firmware and the software on top, with security first at every layer. I was product owner of a flagship security product, designed the interface of a secure communications product and contributed interface work to an advanced security platform.</p>
   </div>
 
   <div class="job">
@@ -100,7 +106,7 @@
     <p>During university, I worked on web projects for government entities.</p>
   </div>
 
-  <h2>Open Source</h2>
+  <h2>Cutting-Edge AI Project</h2>
   <p><b>Wolffish</b> (MIT license): a battle-tested agentic AI harness that plans, uses tools, checks its own results and finishes the job. It runs on Windows, macOS, Linux, Android and iOS, as browser extensions, and on PCs, laptops or VPS servers, with a web UI and support for many AI providers. Used by tens of people.</p>
 
   <h2>Skills, Certifications and Languages</h2>
