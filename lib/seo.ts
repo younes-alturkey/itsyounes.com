@@ -2,6 +2,9 @@
 // because social crawlers (LinkedIn, X, WhatsApp, Slack) do not resolve relative paths.
 export const SITE_URL = 'https://itsyounes.com';
 export const abs = (path: string) => new URL(path, SITE_URL).toString();
+// Bump when the photo, share images or icons change, so browsers and link previews fetch the new files.
+export const IMG_VERSION = 2;
+export const img = (path: string) => abs(`${path}?v=${IMG_VERSION}`);
 
 export const SEO = {
   en: {
@@ -33,7 +36,7 @@ export function personJsonLd(locale: 'en' | 'ar') {
     name: ar ? 'يونس التركي' : 'Younes Alturkey',
     alternateName: ar ? 'Younes Alturkey' : 'يونس التركي',
     url: abs(`/${locale}`),
-    image: abs('/younes.jpg'),
+    image: img('/younes.jpg'),
     jobTitle: ar ? 'قائد هندسي بعقلية الذكاء الاصطناعي' : 'AI-Native Engineering Lead',
     description: ar
       ? 'عالم حاسب بخبرة 10 سنوات، يقود فرق الهندسة ويبني وكلاء ذكاء اصطناعي ينجزون عملًا حقيقيًا.'

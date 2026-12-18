@@ -12,7 +12,7 @@ export const en = {
   hero: {
     name: 'Younes Alturkey',
     sub: 'Riyadh & Jeddah, Saudi Arabia',
-    eyebrow: 'Computer scientist with 10 years of experience, open to',
+    eyebrow: 'Computer scientist with 6+ years of experience, open to',
     roles: 'Engineering Manager · Tech Lead · Principal Engineer · Staff Engineer · Head of Engineering · Founding Engineer · Tech Co-founder',
     h1: 'I lead engineers and build AI agents that get real work done.',
     lede:

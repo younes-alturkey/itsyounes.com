@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Inter, IBM_Plex_Sans_Arabic } from 'next/font/google';
 import { notFound } from 'next/navigation';
 import { getDict, isLocale, locales } from '@/lib/i18n';
-import { SITE_URL, SEO, abs, personJsonLd } from '@/lib/seo';
+import { SITE_URL, SEO, abs, img, personJsonLd } from '@/lib/seo';
 import '../globals.css';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const t = getDict(locale);
   const s = SEO[locale];
   const url = abs(`/${locale}`);
-  const ogImage = { url: abs(`/og-${locale}.jpg`), width: 1200, height: 630, alt: s.ogAlt, type: 'image/jpeg' };
+  const ogImage = { url: img(`/og-${locale}.jpg`), width: 1200, height: 630, alt: s.ogAlt, type: 'image/jpeg' };
   return {
     metadataBase: new URL(SITE_URL),
     title: t.meta.title,
@@ -74,12 +74,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     },
     icons: {
       icon: [
-        { url: abs('/favicon.ico'), sizes: '16x16 32x32 48x48' },
-        { url: abs('/icon-192.png'), type: 'image/png', sizes: '192x192' },
-        { url: abs('/icon-512.png'), type: 'image/png', sizes: '512x512' },
+        { url: img('/favicon.ico'), sizes: '16x16 32x32 48x48' },
+        { url: img('/icon-192.png'), type: 'image/png', sizes: '192x192' },
+        { url: img('/icon-512.png'), type: 'image/png', sizes: '512x512' },
       ],
-      shortcut: abs('/favicon.ico'),
-      apple: [{ url: abs('/apple-touch-icon.png'), sizes: '180x180', type: 'image/png' }],
+      shortcut: img('/favicon.ico'),
+      apple: [{ url: img('/apple-touch-icon.png'), sizes: '180x180', type: 'image/png' }],
     },
   };
 }
