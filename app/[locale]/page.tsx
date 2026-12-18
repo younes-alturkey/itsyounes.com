@@ -14,7 +14,6 @@ const COMPANIES = [
   { name: 'Salla', img: '/logos/salla-logo.png' },
   { name: 'National eLearning Center', img: '/logos/nelc.png' },
   { name: 'NTIS', img: '/logos/ntais.png' },
-  { name: 'Nuqtah', img: '/logos/nuqtah.png' },
   { name: 'Bhr Solutions', img: '/logos/bhr.png' },
   { name: 'SAFCSP', img: '/logos/safcsp.png' },
   { name: 'Nahdi Medical Company', img: '/logos/nahdi.png' },

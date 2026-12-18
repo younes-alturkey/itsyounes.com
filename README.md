@@ -33,39 +33,42 @@ Engineering Manager · Tech Lead · Principal Engineer · Staff Engineer · Head
 ## Education
 
 **B.S. Computer Science, Honors** · King Abdulaziz University, Jeddah · GPA 4.55 / 5 · 2016 – 2021
-Worked as an Intern Developer at the Ministry of Communications and IT alongside my studies.
 
 ## Experience
 
 ### Senior Software Engineer · Salla
 *Jan 2025 – Present*
 
-I work on the merchant dashboard of Salla, one of Saudi Arabia's leading e-commerce platforms. Thousands of merchants use this dashboard every day to run their online stores and serve millions of their own customers. I keep it fast and reliable as it grows and ship new features to production every day, so merchants get better tools without disruption to their business.
+I work on the merchant dashboard of Salla, one of Saudi Arabia's leading e-commerce platforms. Thousands of merchants use this dashboard every day to run their online stores and serve millions of their own customers. I work on merchant onboarding, the reports system, and merchant authentication and security. I keep it fast and reliable as it grows and ship new features to production every day, so merchants get better tools without disruption to their business.
 
 ### Software Engineer · National eLearning Center (NELC)
 *Sep 2023 – Jan 2025*
 
-I built and shipped national digital learning products. I delivered Tawakkalna mini apps, built on the Tawakkalna SDK, that are reachable by 30 million users. I built the Growth platform's Android and iOS app and took it from start to live on both app stores in two weeks. I built a full-stack nomination management system that has served tens of thousands of students, as well as the FutureX platform website and the MyFutureX mobile apps.
+I built and shipped national digital learning products. I delivered Tawakkalna mini apps, built on the Tawakkalna SDK, that are reachable by 30 million users. I built the Growth platform's Android and iOS app and took it from start to live on both app stores in two weeks. I built a full-stack nomination management system that has served tens of thousands of students. I contributed to core features of FutureX, Saudi Arabia's national e-learning platform, and built its website and the MyFutureX mobile apps.
 
 ### Lead Software Engineer · NTIS
 *Aug 2021 – Sep 2023*
 
 At the National Company of Telecommunications & Information Security, I was promoted from Software Engineer to Lead and led a team of seven engineers, spanning software, hardware, firmware and security, to build a proprietary, full-stack secrets management and encryption system from the ground up. We designed our own custom hardware, wrote its firmware in-house and built the software on top, with security as the first requirement at every layer, so the system keeps highly sensitive secrets safe and is built to resist attack.
 
-### Software Engineer · Nuqtah
-*Feb 2021 – Aug 2021*
-
-I built Saudi Arabia's first NFT marketplace, where people create, buy and sell digital collectibles on multiple blockchains.
+- Product owner of a key management system: led its development from the hardware and firmware to the interface and system-wide integration.
+- Designed the interface of a secure fax system and added new features to it.
+- Contributed interface work to a quantum key generation platform.
 
 ### .NET Developer · Saudi Federation for Cybersecurity, Programming & Drones (SAFCSP)
-*Oct 2020 – Feb 2021*
+*Apr 2021 – Aug 2021*
 
-I built Git-Tuwaiq, a proprietary Git server for Tuwaiq Academy that lets students create and share code repositories on infrastructure the academy fully controls. I also led a team of 10 developers that reverse-engineered the Tawakkalna app and built a working proprietary clone of it.
+I built Git-Tuwaiq in .NET, a proprietary, self-hosted Git server for Tuwaiq Academy that lets students create and share code repositories on infrastructure the academy fully controls. I also led a team of 10 developers that reverse-engineered the Tawakkalna app and built a working proprietary clone of it.
 
 ### Developer · Nahdi Medical Company
-*Jun 2020 – Oct 2020*
+*Jan 2021 – Apr 2021*
 
-I built Nahdi's e-commerce mobile app in React Native, bringing hundreds of thousands of products to customers' phones.
+I worked on the initial stages of Nahdi's e-commerce app, which brings hundreds of thousands of products to customers' phones. We built it in Flutter and Dart inside a thin Kotlin native wrapper, on a Magento 2 backend, with Algolia search for product discovery.
+
+### Intern Developer · Ministry of Communications and IT
+*May 2020 – Aug 2020*
+
+During university, I worked on web projects for government entities.
 
 ## Open source
 
@@ -78,7 +81,7 @@ I built Nahdi's e-commerce mobile app in React Native, bringing hundreds of thou
 | Leadership | Team leadership, tech strategy, KPIs, stakeholder management, mentoring, Agile and Scrum (SAFe), PRDs |
 | AI | Agentic AI, AI agents in production, LLM tool calling, prompt and workflow design |
 | Languages | TypeScript, JavaScript, C#, C++, .NET, Python, SQL |
-| Frameworks | React, Next.js, Vue, React Native, Electron, Node.js, Express |
+| Frameworks | React, Next.js, Vue, React Native, Flutter, Electron, Node.js, Express |
 | Cloud | AWS, Google Cloud (GCP), Microsoft Azure |
 | DevOps | Docker, CI/CD pipelines, Azure DevOps, Git, Linux servers, monitoring (Sentry) |
 | Data and quality | PostgreSQL, MySQL, MongoDB, Redis, Algolia, unit and end-to-end testing (Jest, Cypress) |
